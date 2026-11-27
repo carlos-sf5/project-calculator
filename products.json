@@ -1,0 +1,9 @@
+{
+  "productos": [
+    {
+      "name": "project-product",
+      "repositorio": "carlos-sf5/project-calculator-project-product",
+      "version": "0.0.0"
+    }
+  ]
+}
